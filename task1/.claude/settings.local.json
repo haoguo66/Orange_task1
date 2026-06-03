@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx tsc *)",
+      "Bash(npm create *)",
+      "Bash(npm install *)",
+      "Bash(pip install *)",
+      "Bash(rm -f inspection.db)",
+      "Bash(python -c ' *)",
+      "Bash(npm run *)"
+    ]
+  }
+}
